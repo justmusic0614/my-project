@@ -6,14 +6,7 @@
       "Bash(npm:*)",
       "Bash(git add:*)",
       "Bash(git commit:*)",
-      "Bash(git push:*)",
-      "Bash(git config:*)",
       "Bash(git check-ignore:*)",
-      "Bash(git remote:*)",
-      "Bash(ssh:*)",
-      "Bash(scp:*)",
-      "Bash(rsync:*)",
-      "Bash(curl:*)",
       "Bash(jq:*)",
       "Bash(chmod:*)",
       "Bash(./scripts/*:*)",
@@ -24,8 +17,10 @@
       "Bash(pkill:*)",
       "Bash(tee:*)",
       "Bash(wc:*)",
-      "Bash(gh:*)",
       "WebFetch(domain:raw.githubusercontent.com)"
+    ],
+    "ask": [
+      "Bash(git push *)"
     ]
   },
   "hooks": {
